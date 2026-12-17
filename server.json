@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Smidge/cruise-price-check",
+  "title": "Cruise Price Check",
+  "description": "Recorded GBP & USD cruise fares, price drops, itineraries and ship facts across 8 cruise lines.",
+  "websiteUrl": "https://cruisepricecheck.com/cruise-price-api#mcp",
+  "repository": {
+    "url": "https://github.com/Smidge/cruise",
+    "source": "github"
+  },
+  "version": "1.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cruisepricecheck.com/api/mcp"
+    }
+  ]
+}
